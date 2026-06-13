@@ -57,3 +57,8 @@ AI Client ──────> ManageLM Portal ── WebSocket ──> Agent on 
 1. [Create a free account](https://app.managelm.com/register) (up to 10 agents)
 2. Install the agent: `curl -fsSL https://app.managelm.com/install | bash`
 3. Connect through [Claude](https://github.com/managelm/claude-extension), [VS Code](https://github.com/managelm/vscode-extension), [ChatGPT](https://github.com/managelm/openai-gpt), or the [portal](https://app.managelm.com)
+
+## © 2026 RCDevs S.A.
+
+- [Terms and Conditions](https://www.managelm.com/terms.html)
+- [Privacy](https://www.managelm.com/terms.html#privacy)
